@@ -37,7 +37,7 @@
 * identifier = குறிப்பெயர் 
 * literal = நிலையுரு
 * keyword = குறிச்சொல் 
-* token = வில்லை  
+* token = வில்லை - டோக்கன்  
 * reserved word = சிறப்புசொல் 
 
 
