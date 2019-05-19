@@ -1,5 +1,10 @@
 * ruby  = ரூபி
 * data  = தரவு 
+* map/hash = தொர்புரு அணி /(அல்லது) எண்ணிம அடைவு 
+* array = அணி
+* list = பட்டியல்
+* graph = முனை-ஓரம் அடைவு
+* data structure = தரவமைப்பு
 * information  = தகவல் 
 * computer  = கணினி
  
@@ -34,7 +39,6 @@
 * keyword = குறிச்சொல் 
 * token = வில்லை  
 * reserved word = சிறப்புசொல் 
-
 
 
 
